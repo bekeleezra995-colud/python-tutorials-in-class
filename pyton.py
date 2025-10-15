@@ -29,6 +29,7 @@ print(average)
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 print(a,b)
+print("before swap")
 a,b=b,a
 print("after swap")
 print( a, b)
